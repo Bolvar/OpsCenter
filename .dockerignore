@@ -1,0 +1,12 @@
+.git
+.env
+.phpunit.result.cache
+node_modules
+vendor
+storage/logs/*
+storage/framework/cache/*
+storage/framework/sessions/*
+storage/framework/views/*
+bootstrap/cache/*
+database/database.sqlite
+tests
